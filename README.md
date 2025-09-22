@@ -1,3 +1,6 @@
 - COORDINADOR: Pablo Paraiso
 - 22/09/2025
 - Descripcion: Repositorio para planificar viaje de fin de curso
+---
+- Destino: IBIZA
+- Fecha: 05/08/2025 a 15/08/2025
