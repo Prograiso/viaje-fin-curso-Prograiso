@@ -1,0 +1,3 @@
+- COORDINADOR: Pablo Paraiso
+- 22/09/2025
+- Descripcion: Repositorio para planificar viaje de fin de curso
